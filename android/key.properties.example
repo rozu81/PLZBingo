@@ -1,0 +1,8 @@
+# Copy to android/key.properties and fill in LOCALLY.
+# Use forward slashes on Windows to avoid Java .properties backslash escaping.
+# Use a doubled backslash in passwords if the password contains a literal backslash.
+storeFile=C:/Users/YourName/rozu-apps.jks
+storeType=JKS
+keyAlias=rozu
+storePassword=
+keyPassword=
